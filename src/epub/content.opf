@@ -37,15 +37,15 @@
 		<dc:title id="fulltitle">Phoebe, Junior: A Last Chronicle of Carlingford</dc:title>
 		<meta property="file-as" refines="#fulltitle">Phoebe, Junior</meta>
 		<meta property="title-type" refines="#fulltitle">expanded</meta>
-		<dc:subject id="subject-1">England -- Fiction</dc:subject>
-		<dc:subject id="subject-2">Young women -- Fiction</dc:subject>
+		<dc:subject id="subject-1">England--Fiction</dc:subject>
+		<dc:subject id="subject-2">Young women--Fiction</dc:subject>
 		<dc:subject id="subject-3">Domestic fiction</dc:subject>
 		<dc:subject id="subject-4">Bildungsromans</dc:subject>
 		<dc:subject id="subject-5">Feminist fiction</dc:subject>
-		<dc:subject id="subject-6">Children of clergy -- Fiction</dc:subject>
-		<dc:subject id="subject-7">Social classes -- Fiction</dc:subject>
-		<dc:subject id="subject-8">Women -- Employment -- Fiction</dc:subject>
-		<dc:subject id="subject-9">Grandparents -- Fiction</dc:subject>
+		<dc:subject id="subject-6">Children of clergy--Fiction</dc:subject>
+		<dc:subject id="subject-7">Social classes--Fiction</dc:subject>
+		<dc:subject id="subject-8">Women--Employment--Fiction</dc:subject>
+		<dc:subject id="subject-9">Grandparents--Fiction</dc:subject>
 		<meta property="authority" refines="#subject-1">LCSH</meta>
 		<meta property="term" refines="#subject-1">Unknown</meta>
 		<meta property="authority" refines="#subject-2">LCSH</meta>
